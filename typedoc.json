@@ -1,8 +1,9 @@
 {
   "entryPoints": ["./src/index.ts"],
-  "out": "docs/technical-reference",
+  "out": "docs/markdown/technical-reference",
   "includeVersion": true,
   "readme": "none",
+  "excludePrivate": true,
   "hideInPageTOC": true,
   "hideBreadcrumbs": true,
   "exclude": ["**/*+(.spec|.e2e).ts"]
